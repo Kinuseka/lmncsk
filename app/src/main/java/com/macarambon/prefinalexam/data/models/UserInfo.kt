@@ -1,6 +1,6 @@
 package com.macarambon.prefinalexam.data.models
 
-data class User (
+data class UserInfo (
     val id: String,
     val username: String,
     val password: String

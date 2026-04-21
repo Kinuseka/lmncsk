@@ -1,8 +1,10 @@
 package com.macarambon.prefinalexam.screens.login
 
-class LoginPresenter(private var view: LoginContract.View?) : LoginContract.Presenter {
+import com.macarambon.prefinalexam.app.prefinalExam
 
-    private val model = LoginModel()
+class LoginPresenter(private var view: LoginContract.View?, private val app: prefinalExam) : LoginContract.Presenter {
+
+    private val model = LoginModel(app)
     override fun onLoginClicked(username: String, password: String){
         if (username.isNullOrEmpty() || password.isNullOrEmpty()){
             view?.showError("Username and Password must not be empty")
