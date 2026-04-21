@@ -5,7 +5,7 @@ plugins {
 
 android {
     namespace = "com.macarambon.prefinalexam"
-    compileSdk = 34
+    compileSdk = 36
 
     defaultConfig {
         applicationId = "com.macarambon.prefinalexam"

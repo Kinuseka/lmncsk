@@ -1,12 +1,12 @@
 package com.macarambon.prefinalexam.screens.login
 
 import com.macarambon.prefinalexam.app.prefinalExam
-import com.macarambon.prefinalexam.data.models.UserInfo
+import com.macarambon.prefinalexam.data.models.User
 
-class LoginModel(private val app: prefinalExam): LoginContract.Model{
-    private val userInfo = app.userInfo
+class LoginModel(private val app: prefinalExam) {
+    private val userInfo = app.user
 
-    override fun authenticate(username: String, password: String): UserInfo? {
+    fun authenticate(username: String, password: String): User? {
         return if (userInfo.username == username && userInfo.password == password) userInfo else null
     }
 }
